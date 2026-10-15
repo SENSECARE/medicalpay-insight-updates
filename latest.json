@@ -1,10 +1,10 @@
 {
-  "version": "1.0.10",
-  "notes": "v1.0.10",
-  "pub_date": "2026-10-02T23:30:36.523Z",
+  "version": "1.0.11",
+  "notes": "v1.0.11",
+  "pub_date": "2026-10-15T16:20:12.341Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeWowYi9YeVNGcThia0lhbCt1R3FUUGVNZ3RLcDA1TUlqa2xmSzU5K3dNSnlteHpkaW03djFndmE4dDRpbHVTNU1BN09wS01nejVNS2N1TlltMFFNbW1lSUtPMU1ZclE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTgzODE1CWZpbGU6TWVkaWNhbFBheUluc2lnaHQuYXBwLnRhci5negphQ2N0RUpObU03c0s0aUIzN1BVYmlKYjhlWE0vMXNIU293b25CUEtVclY0QTVTdWFQUlYzRnhRZFlNdG8xQS9Wc0tVV1JMSEIrV0x2em5YUWxJNnRBQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeWowYi9YeVNGcTRmLzY5RlM5UVl5amdhS2lCZXB0RkJYN1R4US9HU3JudlVOdUcrUmZGOWQyaFBGUThpM0wzQmlFSnQvcWF6V2VHbDJaV0QxTzZoNWFDTExLMHZJTmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDgxMTg3CWZpbGU6TWVkaWNhbFBheUluc2lnaHQuYXBwLnRhci5negpEL2xBMkxqNVN1c3NFYU5FSjF6Q3FKcjJzRWprZHRvUWF2ZURuSmVlMk9SN1VuK2pSUHhraUNtL0prNjdPUzJEb0E1UkxiK1hVQTMvV2hpTzJNd0VBZz09Cg==",
       "url": "https://sensecare.github.io/medicalpay-insight-updates/MedicalPayInsight.app.tar.gz"
     }
   }
